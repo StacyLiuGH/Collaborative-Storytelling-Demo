@@ -1,0 +1,16 @@
+﻿<Properties StartupConfiguration="{9189085C-BD0C-0E4C-93AA-6FC0C4AC3277}|">
+  <MonoDevelop.Ide.Workbench ActiveDocument="../../Documents/02 Projects/TableTop Story-telling project/Codes/Unity Communication/TabletopTracking_4:8/server.py">
+    <Files>
+      <File FileName="../../Documents/02 Projects/TableTop Story-telling project/Codes/Unity Communication/TabletopTracking_4:8/server.py" Line="248" Column="5" />
+    </Files>
+  </MonoDevelop.Ide.Workbench>
+  <MonoDevelop.Ide.DebuggingService.PinnedWatches />
+  <MonoDevelop.Ide.Workspace ActiveConfiguration="Debug" />
+  <MonoDevelop.Ide.ItemProperties.Assembly-CSharp PreferredExecutionTarget="9208f88f-b845-4759-bb25-080aa0dc10a2" />
+  <MonoDevelop.Ide.DebuggingService.Breakpoints>
+    <BreakpointStore>
+      <Breakpoint file="/Users/liuting/Documents/02 Projects/TableTop Story-telling project/Codes/Unity Communication/TabletopTracking_4:8/server.py" line="243" column="1" />
+    </BreakpointStore>
+  </MonoDevelop.Ide.DebuggingService.Breakpoints>
+  <MultiItemStartupConfigurations />
+</Properties>
